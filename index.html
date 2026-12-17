@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recamán Şifreleme</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="eyebrow">MATEMATİK • KRİPTOGRAFİ</div>
+      <h1>Recamán Şifreleme</h1>
+      <p>Metinlerini Recamán tabanlı sayı eşleştirmesiyle şifrele ve çöz.</p>
+    </header>
+
+    <section class="panel">
+      <label for="key">Şifreleme anahtarı</label>
+      <input id="key" type="number" min="0" max="900" value="3">
+      <p class="hint">Şifreleme ve çözme işlemlerinde aynı anahtarı kullan.</p>
+
+      <label for="plain">Şifrelenecek metin</label>
+      <textarea id="plain" rows="4" spellcheck="false">Merhaba dunya</textarea>
+      <div class="actions">
+        <button id="encrypt" class="primary">Şifrele</button>
+        <button id="clear" class="secondary">Temizle</button>
+      </div>
+
+      <label for="cipher">Şifreli metin</label>
+      <textarea id="cipher" rows="4" spellcheck="false" placeholder="Şifreli metin burada görünecek..."></textarea>
+      <div class="actions">
+        <button id="decrypt" class="primary">Şifreyi çöz</button>
+        <button id="copy" class="secondary">Kopyala</button>
+      </div>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+    </section>
+
+    <footer>Recamán Dizisi • C ile geliştirilmiştir</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
